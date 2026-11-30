@@ -1,4 +1,4 @@
-<h1 align="center">Deborah</h1>
+<h1 align="center">Deborah Osunkunle</h1>
 
 <p align="center"><b>Data Analytics | Learning, Building and Growing</b></p>
 
